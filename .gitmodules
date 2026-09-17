@@ -1,3 +1,6 @@
 [submodule "lfg"]
 	path = lfg
 	url = https://github.com/peguesj/lfg.git
+[submodule "claude-helpers/vantage-graph"]
+	path = claude-helpers/vantage-graph
+	url = ../vantage-graph.git
