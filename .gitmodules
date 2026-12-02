@@ -4,3 +4,6 @@
 [submodule "claude-helpers/vantage-graph"]
 	path = claude-helpers/vantage-graph
 	url = ../vantage-graph.git
+[submodule "orgd"]
+	path = orgd
+	url = ../orgd.git
